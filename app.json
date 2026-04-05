@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Prismatic Scanner",
+    "slug": "prismatic-scanner",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0a0e1a"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSCameraUsageDescription": "This app uses camera to scan team entry QR codes."
+      }
+    },
+    "android": {
+      "permissions": [
+        "CAMERA"
+      ],
+      "package": "com.prismatic.scanner"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
