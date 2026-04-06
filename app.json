@@ -26,6 +26,15 @@
     },
     "web": {
       "bundler": "metro"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c31672d4-f8a5-4712-8ade-eeb76fee94a9"
+      }
+    },
+    "plugins": [
+      "expo-asset",
+      "expo-secure-store"
+    ]
   }
 }

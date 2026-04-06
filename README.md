@@ -41,7 +41,7 @@ Single React Native app for hackathon operations with role-based modes:
 - `EXPO_PUBLIC_DEFAULT_SCAN_KEY` (optional default)
 - `EXPO_PUBLIC_DEFAULT_ADMIN_KEY` (optional default)
 
-## Folder Structure
+## Folder Structuren
 
 - `src/core` -> theme + environment config
 - `src/network` -> typed API client and contracts
